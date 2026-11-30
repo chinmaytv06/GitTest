@@ -1,1 +1,3 @@
-print("This is profile file from main")
+def demo():    
+    print("This is profile file")
+demo()
